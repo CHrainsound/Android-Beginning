@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".NotifyActivity">
+
+    <ImageView
+        android:id="@+id/sivw_notify_Noshirophoto"
+        android:layout_width="420dp"
+        android:layout_height="210dp"
+        app:srcCompat="@drawable/_20251202125901_26_60"
+        tools:ignore="MissingConstraints"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:layout_width="380dp"
+        android:layout_height="381dp"
+        android:text="能代号轻巡洋舰（IJN Noshiro, のしろ）是旧日本帝国海军在二战期间服役的阿贺野级轻巡洋舰2号舰，其命名来源与日本东北地区，秋田县米代川下游的别称，能代川。\n该舰在1941年9月4日才正式在横须贺海军工厂（Yokosuka Naval Arsenal）开工建设，暂称“第133号舰”，该舰也是该级唯一一艘在横须贺建造的舰艇，阿贺野、矢矧与酒匂均建于佐世保。1942年5月15日，该舰被正式命名“能代”。1942年7月19日，能代入水，入籍吴镇守府，开始舾装。1943年6月30日，能代完成舾装，正式竣工入列。
+1944年10月26日能代行至班乃以西，遭胡蜂与考彭斯空袭后沉没，1944年12月20日，能代除籍。"
+        app:layout_constraintTop_toBottomOf="@id/sivw_notify_Noshirophoto"
+        tools:ignore="MissingConstraints"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
